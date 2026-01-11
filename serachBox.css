@@ -1,0 +1,15 @@
+.body{
+   background-color: #9ca188;;
+}
+
+.serchBox{
+   text-align: center;
+    
+}
+
+.card{
+   display: flex;
+   justify-content: center;
+   margin: 10px;
+   
+}
